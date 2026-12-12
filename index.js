@@ -1,4 +1,4 @@
-let message = "My Git Project";
+let message = "My Portfolio";
 
 console.log(message);
 let name = "Ali";
